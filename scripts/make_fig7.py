@@ -1,4 +1,4 @@
-"""Fig. 7 | Test on an inter-laboratory study with a common protocol."""
+"""Fig. 7 | Inter-laboratory tests: predictions, offsets between laboratories and corrections."""
 from __future__ import annotations
 
 import numpy as np
@@ -34,11 +34,11 @@ def draw_a(fig, spec):
 
 def draw_b(fig, spec):
     t = pd.read_csv(RES / "26_tau.csv").set_index("setting").loc["Stacked model, all sources"]; e = pd.read_csv(RES / "21_external_variance.csv").set_index("grouping"); ax = fig.add_subplot(spec)
-    x = pd.read_csv(RES / "26_tau.csv").set_index("setting").loc["Stacked model, lowest source removed"]
-    rows = [("Compiled\nsources (59)", t.tau, t.lo, t.hi, C["red"]), ("Lowest source\nremoved (58)", x.tau, x.lo, x.hi, C["yellow"]), ("Inter-laboratory\ntests (124)", *e.loc["test_id", ["tau_log", "tau_lo95", "tau_hi95"]], C["teal"]),
-            ("Laboratories\n(37)", *e.loc["lab_id", ["tau_log", "tau_lo95", "tau_hi95"]], C["blue"])]
+    x = pd.read_csv(RES / "26_tau.csv").set_index("setting").loc["Stacked model, lowest source removed"]; o = pd.read_csv(RES / "28_offset.csv").set_index("set")
+    rows = [("Compiled\nsources (59)", t.tau, t.lo, t.hi, C["red"]), ("Lowest source\nremoved (58)", x.tau, x.lo, x.hi, C["yellow"]), ("Own procedures\n(31)", *o.loc["Test 1, all laboratories", ["tau", "lo", "hi"]], C["teal"]),
+            ("Two extremes\nremoved (29)", *o.loc["Test 1, without the two extreme laboratories", ["tau", "lo", "hi"]], C["purple"]), ("Common protocol\n(37)", *e.loc["lab_id", ["tau_log", "tau_lo95", "tau_hi95"]], C["blue"])]
     for i, (_, v, lo, hi, col) in enumerate(rows):
-        ax.plot([lo, hi], [i, i], color=col, lw=4, solid_capstyle="round"); ax.scatter(v, i, s=115, color=col, ec=INK, lw=1.1, zorder=3); ax.text(v, i - 0.2, f"{v:.2f}", ha="center", va="bottom", fontsize=11, fontweight="bold")
+        ax.plot([lo, hi], [i, i], color=col, lw=4, solid_capstyle="round"); ax.scatter(v, i, s=115, color=col, ec=INK, lw=1.1, zorder=3); ax.text(v, i - 0.24, f"{v:.2f}", ha="center", va="bottom", fontsize=11, fontweight="bold")
     ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows]); ax.set_ylim(len(rows) - 0.5, -0.6); ax.set_xlim(0, 0.88); ax.set_xticks([0, 0.2, 0.4, 0.6, 0.8])
     sax(ax, xlabel="Offset between groups, τ (ln units)")
     return [ax]
@@ -76,7 +76,7 @@ def draw_d(fig, spec):
 
 def layout(fig):
     gs = fig.add_gridspec(2, 1, height_ratios=[1, 1.12], hspace=0.30)
-    top = gs[0].subgridspec(1, 2, width_ratios=[1.55, 1], wspace=0.36); bot = gs[1].subgridspec(1, 2, width_ratios=[1.12, 1], wspace=0.22)
+    top = gs[0].subgridspec(1, 2, width_ratios=[1.55, 1], wspace=0.38); bot = gs[1].subgridspec(1, 2, width_ratios=[1.12, 1], wspace=0.22)
     return {"a": top[0], "b": top[1], "c": bot[0], "d": bot[1]}
 
 

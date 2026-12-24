@@ -9,7 +9,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from scipy.stats import spearmanr
 
-from fig_common import C, INK, MUTED, FAMILY_COL, FAMILY_LAB, GROUP_COL, RES, diverging_cmap, note, render, sax
+from fig_common import C, INK, MUTED, FAMILY_COL, FAMILY_LAB, GROUP_COL, RES, ROOT, diverging_cmap, note, render, sax
 from bmp_common import GROUP, TARGET, load_data
 
 DF = load_data()
@@ -236,7 +236,7 @@ def S6():
 
 
 # ---------------------------------------------------------------- S8 external test, variants
-TR = [("All sources, milled coded as mechanical", "All sources", "red"), ("Without the 2026 inter-laboratory records", "Four records of the\nlater study removed", "yellow"), ("Without the 2026 records, coded as untreated", "Removed, substrates\ncoded as untreated", "teal")]
+TR = [("All sources, milled coded as mechanical", "All sources", "red"), ("Without the 2026 inter-laboratory records", "Records of the own-\nprocedure study removed", "yellow"), ("Without the 2026 records, coded as untreated", "Removed, substrates\ncoded as untreated", "teal")]
 
 
 def s9a(fig, spec):
@@ -245,7 +245,7 @@ def s9a(fig, spec):
         ax.plot([g[s]] * 2, [i - 0.3, i + 0.3], color=INK, lw=2.8)
         for (t, _, c), o in zip(TR, (-0.2, 0, 0.2)):
             ax.scatter(d[(d.training == t) & (d.substrate == s)]["Average of three"], i + o, s=58, color=C[c], ec=INK, lw=0.9, zorder=3)
-    ax.set_yticks(range(5)); ax.set_yticklabels([l for _, l in sub]); ax.set_ylim(-2.9, 4.6); ax.set_xlim(220, 505); ax.set_xticks([250, 300, 350, 400, 450, 500]); sax(ax, xlabel="BMP (mL g$^{-1}$ VS)")
+    ax.set_yticks(range(5)); ax.set_yticklabels([l for _, l in sub]); ax.set_ylim(-3.6, 4.6); ax.set_xlim(220, 505); ax.set_xticks([250, 300, 350, 400, 450, 500]); sax(ax, xlabel="BMP (mL g$^{-1}$ VS)")
     ax.legend([Line2D([], [], color=INK, lw=2.8)] + [Line2D([], [], marker="o", ls="", mfc=C[c], mec=INK, ms=7.5) for *_, c in TR], ["Laboratory median"] + [l for _, l, _ in TR], loc="lower left", fontsize=10.5, frameon=False, handlelength=1.3, borderaxespad=0.1); return [ax]
 
 
@@ -264,8 +264,39 @@ def s9c(fig, spec):
     ax.set_xticks(range(3)); ax.set_xticklabels(["Cellulose", "One\nrandom", "Two\nrandom"]); ax.set_ylim(0, 48); ax.set_yticks([0, 10, 20, 30, 40]); sax(ax, ylabel="MAE from median (mL g$^{-1}$ VS)", tick=10.5); ax.legend(loc="upper left", fontsize=10.5, frameon=False, handlelength=1.1, borderaxespad=0.0); return [ax]
 
 
+LAB2 = [("Cellulose", "Cellulose", "blue"), ("Rabbit feed", "Rabbit feed", "yellow"), ("Sunflower seeds", "Sunflower seeds", "red"), ("Wheat straw", "Wheat straw", "purple")]
+
+
+def s9d(fig, spec):
+    r = pd.read_csv(ROOT / "data" / "hafner2026" / "data" / "BMP_rep.csv"); M = r[r.test == 1].groupby(["lab_id", "file_id", "substrate"]).bmp_rep.mean().groupby(["lab_id", "substrate"]).mean().unstack(); R = 100 * M / M.median(); R = R.loc[np.log(R).mean(axis=1).sort_values().index]; ax = fig.add_subplot(spec); x = np.arange(1, len(R) + 1)
+    for s, l, c in LAB2: ax.scatter(x, R[s], s=30, color=C[c], ec=INK, lw=0.6, zorder=2, label=l)
+    ax.scatter(x, np.exp(np.log(R).mean(axis=1)), marker="_", s=60, color=INK, lw=2.4, zorder=3, label="Laboratory mean"); ax.axhline(100, color=INK, lw=1, ls=":")
+    ax.set_xticks([1, 11, 21, 31]); ax.set_xlim(0, 32); ax.set_ylim(35, 262); ax.set_yticks([50, 100, 150, 200, 250]); sax(ax, xlabel="Laboratories (ranked)", ylabel="BMP (% of substrate median)", tick=10.5); ax.legend(loc="upper left", fontsize=10.5, frameon=False, handletextpad=0.3, borderaxespad=0.1); return [ax]
+
+
+def s9e(fig, spec):
+    d = pd.read_csv(RES / "28_correction.csv"); d = d[(d.inputs == "With theoretical BMP") & (d.laboratories == "all") & (d.design == "any two")]; ax = fig.add_subplot(spec); ms = [("Own references, raw mean", "In-house, raw mean"), ("Own references, shrunken", "In-house, shrunken"), ("Shared, other substrates", "Shared correction"), ("Median of other laboratories", "Median of others")]
+    for i, (m, _) in enumerate(ms):
+        for t, c, o in [("Test 1", "red", -0.14), ("Test 2", "blue", 0.14)]:
+            r = d[(d.test == t) & (d.method == m)].iloc[0]; ax.plot([r.lo_none, r.hi_none], [i + o] * 2, color=C[c], lw=2.6, solid_capstyle="round"); ax.scatter(r.d_none, i + o, s=52, color=C[c], ec=INK, lw=0.9, zorder=3)
+    ax.axvline(0, color=INK, lw=1, ls=":"); ax.set_yticks(range(4)); ax.set_yticklabels([l for _, l in ms]); ax.set_ylim(4.75, -0.6); ax.set_xlim(-72, 20); ax.set_xticks([-60, -40, -20, 0, 20]); sax(ax, xlabel="Change in MAE, k = 2 (mL g$^{-1}$ VS)")
+    ax.legend([Line2D([], [], color=C[c], lw=2.6, marker="o", mec=INK, ms=7) for c in ("red", "blue")], ["First round (31)", "Second round (23)"], loc="lower left", fontsize=10.5, frameon=False, handlelength=1.6, borderaxespad=0.1); return [ax]
+
+
+def s9f(fig, spec):
+    d = pd.read_csv(RES / "28_correction.csv"); d = d[(d.inputs == "With theoretical BMP") & (d.design == "any two")]; ax = fig.add_subplot(spec); gr = [("Test 1", "all", "First\n(31)"), ("Test 1", "without the two extreme ones", "First\n(29)"), ("Test 2", "all", "Second\n(23)")]
+    for j, (m, l, c) in enumerate([("Median of other laboratories", "No references", "blue"), ("Median of other laboratories, own references, raw mean", "In-house, raw mean", "purple"), ("Median of other laboratories, own references, shrunken", "In-house, shrunken", "red")]):
+        v = [d[(d.test == t) & (d.laboratories == g) & (d.method == m)].MAE.iat[0] for t, g, _ in gr]; ax.bar(np.arange(3) + (j - 1) * 0.26, v, width=0.25, color=C[c], ec=INK, lw=0.9, label=l)
+    ax.set_xticks(range(3)); ax.set_xticklabels([g[2] for g in gr]); ax.set_ylim(0, 74); ax.set_yticks([0, 20, 40, 60]); sax(ax, ylabel="MAE from median (mL g$^{-1}$ VS)", tick=10.5); ax.legend(loc="upper left", fontsize=10.5, frameon=False, handlelength=1.1, borderaxespad=0.0); return [ax]
+
+
 def S8():
-    render("FigS8_external_variants", (13.4, 4.6), grid([1.1, 0.95, 0.85], 0.68), {"a": (s9a, (5.6, 4.6)), "b": (s9b, (6.2, 4.2)), "c": (s9c, (4.6, 4.2))})
+    def two(fig):
+        g = fig.add_gridspec(2, 1, hspace=0.34); z = {}
+        for i, k in enumerate(["abc", "def"]):
+            h = g[i].subgridspec(1, 3, width_ratios=[1.1, 0.95, 0.85], wspace=0.68); z.update({a: h[j] for j, a in enumerate(k)})
+        return z
+    render("FigS8_external_variants", (13.4, 9.6), two, {"a": (s9a, (5.6, 4.6)), "b": (s9b, (6.2, 4.2)), "c": (s9c, (4.6, 4.2)), "d": (s9d, (5.6, 4.6)), "e": (s9e, (6.2, 4.2)), "f": (s9f, (4.8, 4.2))}, rows=[["a", "b", "c"], ["d", "e", "f"]], cols=[["a", "d"], ["b", "e"], ["c", "f"]])
 
 
 # ---------------------------------------------------------------- S10 collinearity of the reported variables

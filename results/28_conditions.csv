@@ -1,0 +1,12 @@
+item,value
+compiled sources that report the ISR,30.0
+compiled sources with a median ISR of 1.5-3,12.0
+"two extreme laboratories, lowest ratio to the median",1.6345381526104414
+"two extreme laboratories, highest ratio to the median",2.286149693099249
+"laboratories, first test",31.0
+"laboratories with a median ISR of 1.5-3, first test",25.0
+"median ISR, first test",1.996
+"median duration (d), first test",33.0
+"median duration (d), second test",37.8
+"cellulose BMP, laboratory E01",743.9999999999998
+"cellulose BMP, laboratory E24",695.2000000000002

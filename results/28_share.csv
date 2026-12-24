@@ -1,0 +1,19 @@
+comparison,quantity,estimate,lo,hi
+"All sources, all laboratories",tau of the laboratories,0.1809394003584233,0.07709885773171847,0.25434647404782834
+"All sources, all laboratories","tau of the sources, same estimator",0.5365061200821055,0.300831690842349,0.7814480521022151
+"All sources, all laboratories",share of the variance of the source offset,0.11374097127102532,0.018590579611107168,0.4877012339855514
+"All sources, all laboratories","sd between laboratories, single substrate",0.20695687625151257,0.12331482779151953,0.27618391186270935
+"All sources, all laboratories",sd between source means of one substrate name,0.3121876649587792,0.22709674504787178,0.3908690537539496
+"All sources, all laboratories",share of the variance between source means of one name,0.4394689969739758,0.14540372900032963,1.0561251578682789
+Lowest source and two extreme laboratories removed,tau of the laboratories,0.09112139236700133,0.05821823305273123,0.11594029977589689
+Lowest source and two extreme laboratories removed,"tau of the sources, same estimator",0.3594349380753373,0.28523395935243967,0.4192824946437732
+Lowest source and two extreme laboratories removed,share of the variance of the source offset,0.06426878885012564,0.02591856549201601,0.1264808379467725
+Lowest source and two extreme laboratories removed,"sd between laboratories, single substrate",0.1420190795102601,0.10091573651218039,0.1747969850105427
+Lowest source and two extreme laboratories removed,sd between source means of one substrate name,0.3121876649587792,0.22709674504787178,0.3908690537539496
+Lowest source and two extreme laboratories removed,share of the variance between source means of one name,0.20694832142632646,0.09322362618541143,0.4334982333229559
+"Lowest source removed, all laboratories",tau of the laboratories,0.1809394003584233,0.07597781077166821,0.2550769904018945
+"Lowest source removed, all laboratories","tau of the sources, same estimator",0.3594349380753373,0.28337599617459974,0.4156757041286312
+"Lowest source removed, all laboratories",share of the variance of the source offset,0.2534111469310063,0.04557602057921188,0.5828099579438034
+"Lowest source removed, all laboratories","sd between laboratories, single substrate",0.20695687625151257,0.12381513980413061,0.27533653546782394
+"Lowest source removed, all laboratories",sd between source means of one substrate name,0.3121876649587792,0.22709674504787178,0.3908690537539496
+"Lowest source removed, all laboratories",share of the variance between source means of one name,0.4394689969739758,0.1453536128859755,1.0455490329921022

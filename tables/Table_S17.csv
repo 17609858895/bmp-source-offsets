@@ -1,16 +1,30 @@
-﻿Training records,Substrate,Laboratory median,Elastic net,Extra trees,LightGBM,Three-model average
-All sources,Pig feed,369.1,294.7,302.9,350.1,315.9
-All sources,Animal feed,369.8,292.7,300.0,342.8,311.8
-All sources,Lipid-rich feed,484.3,325.5,311.7,359.7,332.3
-All sources,Wheat straw,276.9,266.0,244.7,229.5,246.8
-All sources,Cellulose,351.9,285.2,314.9,336.1,312.1
-Four records of the later study removed,Pig feed,369.1,290.5,306.3,333.9,310.2
-Four records of the later study removed,Animal feed,369.8,288.7,303.1,310.7,300.8
-Four records of the later study removed,Lipid-rich feed,484.3,321.3,315.1,331.2,322.5
-Four records of the later study removed,Wheat straw,276.9,262.1,250.8,241.4,251.4
-Four records of the later study removed,Cellulose,351.9,280.6,311.2,309.5,300.4
-"Four records of the later study removed, substrates coded as untreated",Pig feed,369.1,288.2,293.8,312.2,298.1
-"Four records of the later study removed, substrates coded as untreated",Animal feed,369.8,286.3,292.0,287.6,288.6
-"Four records of the later study removed, substrates coded as untreated",Lipid-rich feed,484.3,318.9,301.4,310.0,310.1
-"Four records of the later study removed, substrates coded as untreated",Wheat straw,276.9,259.7,239.8,235.5,245.0
-"Four records of the later study removed, substrates coded as untreated",Cellulose,351.9,278.2,309.1,296.9,294.7
+﻿Study,Training records,Substrate,Laboratory median,Elastic net,Extra trees,LightGBM,Three-model average
+Common-protocol study,All sources,Pig feed,369.1,294.7,302.9,350.1,315.9
+Common-protocol study,All sources,Animal feed,369.8,292.7,300.0,342.8,311.8
+Common-protocol study,All sources,Lipid-rich feed,484.3,325.5,311.7,359.7,332.3
+Common-protocol study,All sources,Wheat straw,276.9,266.0,244.7,229.5,246.8
+Common-protocol study,All sources,Cellulose,351.9,285.2,314.9,336.1,312.1
+Common-protocol study,Four records of the own-procedure study removed,Pig feed,369.1,290.5,306.3,333.9,310.2
+Common-protocol study,Four records of the own-procedure study removed,Animal feed,369.8,288.7,303.1,310.7,300.8
+Common-protocol study,Four records of the own-procedure study removed,Lipid-rich feed,484.3,321.3,315.1,331.2,322.5
+Common-protocol study,Four records of the own-procedure study removed,Wheat straw,276.9,262.1,250.8,241.4,251.4
+Common-protocol study,Four records of the own-procedure study removed,Cellulose,351.9,280.6,311.2,309.5,300.4
+Common-protocol study,"Four records of the own-procedure study removed, substrates coded as untreated",Pig feed,369.1,288.2,293.8,312.2,298.1
+Common-protocol study,"Four records of the own-procedure study removed, substrates coded as untreated",Animal feed,369.8,286.3,292.0,287.6,288.6
+Common-protocol study,"Four records of the own-procedure study removed, substrates coded as untreated",Lipid-rich feed,484.3,318.9,301.4,310.0,310.1
+Common-protocol study,"Four records of the own-procedure study removed, substrates coded as untreated",Wheat straw,276.9,259.7,239.8,235.5,245.0
+Common-protocol study,"Four records of the own-procedure study removed, substrates coded as untreated",Cellulose,351.9,278.2,309.1,296.9,294.7
+"Own-procedure study, first round",Four records of the own-procedure study removed,Cellulose,368.8,261.6,314.6,294.6,290.3
+"Own-procedure study, first round",Four records of the own-procedure study removed,Rabbit feed,338.1,282.3,336.3,306.8,308.5
+"Own-procedure study, first round",Four records of the own-procedure study removed,Sunflower seeds,498.0,312.9,310.9,277.6,300.5
+"Own-procedure study, first round",Four records of the own-procedure study removed,Wheat straw,282.0,298.2,293.7,304.1,298.7
+"Own-procedure study, first round","Four records of the own-procedure study removed, theoretical BMP not supplied",Cellulose,368.8,276.0,307.3,287.7,290.3
+"Own-procedure study, first round","Four records of the own-procedure study removed, theoretical BMP not supplied",Rabbit feed,338.1,282.0,335.4,294.1,303.9
+"Own-procedure study, first round","Four records of the own-procedure study removed, theoretical BMP not supplied",Sunflower seeds,498.0,276.5,303.6,269.3,283.2
+"Own-procedure study, first round","Four records of the own-procedure study removed, theoretical BMP not supplied",Wheat straw,282.0,298.2,293.7,304.1,298.7
+"Own-procedure study, second round",Four records of the own-procedure study removed,Cellulose,372.0,261.6,314.6,294.6,290.3
+"Own-procedure study, second round",Four records of the own-procedure study removed,Bird feed,378.9,273.5,375.6,395.5,348.2
+"Own-procedure study, second round",Four records of the own-procedure study removed,Whey,430.5,286.5,356.1,401.4,348.0
+"Own-procedure study, second round","Four records of the own-procedure study removed, theoretical BMP not supplied",Cellulose,372.0,276.0,307.3,287.7,290.3
+"Own-procedure study, second round","Four records of the own-procedure study removed, theoretical BMP not supplied",Bird feed,378.9,283.7,385.8,391.0,353.5
+"Own-procedure study, second round","Four records of the own-procedure study removed, theoretical BMP not supplied",Whey,430.5,279.6,348.3,394.7,340.9

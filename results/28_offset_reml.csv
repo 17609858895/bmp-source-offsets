@@ -1,0 +1,12 @@
+set,tau_REML,sigma_REML
+"Test 1, all laboratories",0.1796500191569812,0.10854937530356362
+"Test 1, without the two extreme laboratories",0.09112166482161473,0.10750227732162444
+"Test 1, reference laboratories",0.0600007311840326,0.0462265461204543
+"Test 1, other laboratories",0.198565629319599,0.11688026041772413
+"Test 1, other laboratories without the two extreme ones",0.09263695110850219,0.11607802799607814
+"Test 1, BMP recalculated from the volumes",0.17729796303525408,0.11445051617674733
+"Test 1, recalculated, without the two extreme laboratories",0.12740922379551423,0.11414744919005422
+"Test 1, laboratories that took part in both tests",0.16597059279796186,0.1198124326727016
+"Test 2, all laboratories",0.07893910024912702,0.14127458243063323
+"Test 2, other laboratories",0.07323174744409637,0.1598957602503342
+"Test 2, BMP recalculated from the volumes",0.1957251869746157,0.07875684741777497
