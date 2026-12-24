@@ -70,8 +70,9 @@ def s2a(fig, spec):
 
 def s2b(fig, spec):
     m = pd.read_csv(RES / "07_stacking_metrics.csv").set_index("model"); s = pd.read_csv(RES / "26_combo_summary.csv").set_index("combination").R2; n = pd.read_csv(RES / "26_dup.csv")
-    rows = [("Learner picked by inner validation", m.R2["Best-single(inner)"], C["purple"]), ("Mean of five best inner learners", m.R2["Top5-average"], C["teal"]), ("Elastic net", m.R2["ElasticNet"], C["blue"]),
-            ("Median three-model average", s["Median triple"], C["yellow"]), ("Mean of all 21 learners", s["All learners"], C["green"]), ("Stack, non-negative weights", m.R2["Stack-NNLS"], C["mauve"]), ("Three-model average", s["ElasticNet+ExtraTrees+LightGBM"], C["red"])]
+    one = pd.read_csv(RES / "01_benchmark_metrics.csv").query("protocol == 'loso'").set_index("model").R2
+    rows = [("Learner picked by inner validation", m.R2["Best-single(inner)"], C["purple"]), ("Median three-model average", s["Median triple"], C["yellow"]),
+            ("Elastic net", one["ElasticNet"], C["blue"]), ("Mean of five best inner learners", m.R2["Top5-average"], C["teal"]), ("Mean of all 21 learners", s["All learners"], C["green"]), ("Stack, non-negative weights", m.R2["Stack-NNLS"], C["mauve"]), ("Three-model average", s["ElasticNet+ExtraTrees+LightGBM"], C["red"])]
     rows.sort(key=lambda r: r[1]); ax = fig.add_subplot(spec)
     for i, (l, v, c) in enumerate(rows):
         ax.barh(i, v, color=c, ec=INK, lw=0.9, height=0.62); ax.text(v + 0.004, i, f"{v:.2f}", va="center", fontsize=10.5)
