@@ -1,0 +1,2 @@
+n_names,n_sources,n_records,source_by_name_means,sd_between_source_means_ln,lo,hi,sd_without_replicate_scatter,sd_within_source_same_name_ln,relative_sd_pct
+21,22,157,57,0.3121876649587792,0.22730338555516563,0.3891503873690409,0.21490583853805145,0.26988133181655405,31.995093475461502

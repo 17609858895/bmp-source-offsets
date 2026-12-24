@@ -1,0 +1,100 @@
+﻿Analysis,Training records,References,Method,Laboratories,MAE,Share of laboratories improved,Change in MAE,Lower 95%,Upper 95%,"Change against in-house references, shrunken offset",Lower 95% (in-house),Upper 95% (in-house)
+Correction,All sources,Cellulose,"Mean of the other substrates, no model",37,91.189,0.459,3.957,-3.112,11.791,21.578,15.129,28.535
+Correction,All sources,Cellulose,Median of other laboratories,37,33.211,0.919,-54.021,-64.151,-43.11,-36.4,-43.554,-28.749
+Correction,All sources,Cellulose,No correction,37,87.231,0.0,0.0,0.0,0.0,17.62,13.001,22.142
+Correction,All sources,Cellulose,"In-house references, raw mean offset",37,56.895,0.919,-30.337,-38.122,-22.189,-12.717,-16.111,-9.117
+Correction,All sources,Cellulose,"In-house references, shrunken offset",37,69.611,0.919,-17.62,-22.142,-13.001,0.0,0.0,0.0
+Correction,All sources,Cellulose,Shared correction including the predicted substrate,37,54.055,0.892,-33.177,-39.243,-26.542,-15.556,-19.36,-11.464
+Correction,All sources,Cellulose,Shared correction from the other substrates,37,59.563,0.892,-27.668,-34.3,-20.643,-10.048,-14.454,-5.421
+Correction,All sources,Cellulose,Shared correction from the same references,37,63.306,0.919,-23.926,-27.536,-19.902,-6.306,-9.756,-2.891
+Correction,All sources,One random,"Mean of the other substrates, no model",37,76.568,0.568,-0.896,-7.601,6.581,16.387,10.302,21.605
+Correction,All sources,One random,Median of other laboratories,37,31.348,0.919,-46.116,-55.38,-35.577,-28.833,-35.512,-22.308
+Correction,All sources,One random,No correction,37,77.463,0.0,0.0,0.0,0.0,17.283,10.309,23.656
+Correction,All sources,One random,"In-house references, raw mean offset",37,67.166,0.649,-10.297,-19.469,-0.317,6.985,3.239,10.787
+Correction,All sources,One random,"In-house references, shrunken offset",37,60.181,0.784,-17.283,-23.656,-10.309,0.0,0.0,0.0
+Correction,All sources,One random,Shared correction including the predicted substrate,37,48.189,0.892,-29.275,-35.808,-21.787,-11.992,-16.867,-8.059
+Correction,All sources,One random,Shared correction from the other substrates,37,53.001,0.838,-24.462,-31.388,-16.475,-7.179,-12.284,-2.958
+Correction,All sources,One random,Shared correction from the same references,37,66.599,0.811,-10.865,-16.67,-4.02,6.418,1.51,10.718
+Correction,All sources,Two random,"Mean of the other substrates, no model",37,73.998,0.541,-1.637,-8.644,5.683,19.978,12.762,25.739
+Correction,All sources,Two random,Median of other laboratories,37,30.859,0.946,-44.776,-54.465,-34.228,-23.161,-30.34,-16.522
+Correction,All sources,Two random,No correction,37,75.635,0.0,0.0,0.0,0.0,21.615,12.716,30.345
+Correction,All sources,Two random,"In-house references, raw mean offset",37,60.745,0.784,-14.89,-24.537,-4.45,6.725,4.737,9.111
+Correction,All sources,Two random,"In-house references, shrunken offset",37,54.02,0.838,-21.615,-30.345,-12.716,0.0,0.0,0.0
+Correction,All sources,Two random,Shared correction including the predicted substrate,37,46.604,0.919,-29.031,-36.182,-21.402,-7.416,-13.154,-2.843
+Correction,All sources,Two random,Shared correction from the other substrates,37,51.211,0.892,-24.424,-32.133,-16.367,-2.809,-8.631,1.643
+Correction,All sources,Two random,Shared correction from the same references,37,56.846,0.784,-18.788,-26.016,-11.43,2.827,-2.557,6.968
+Correction,Four records of the later study removed,Cellulose,"Mean of the other substrates, no model",37,91.189,0.486,-0.441,-8.087,8.075,21.614,15.088,28.65
+Correction,Four records of the later study removed,Cellulose,Median of other laboratories,37,33.211,0.919,-58.419,-69.053,-46.682,-36.364,-43.696,-28.33
+Correction,Four records of the later study removed,Cellulose,No correction,37,91.63,0.0,0.0,0.0,0.0,22.055,17.075,27.044
+Correction,Four records of the later study removed,Cellulose,"In-house references, raw mean offset",37,56.962,0.919,-34.668,-42.297,-26.517,-12.613,-15.844,-9.183
+Correction,Four records of the later study removed,Cellulose,"In-house references, shrunken offset",37,69.575,0.919,-22.055,-27.044,-17.075,0.0,0.0,0.0
+Correction,Four records of the later study removed,Cellulose,Shared correction including the predicted substrate,37,56.282,0.892,-35.348,-42.228,-27.806,-13.293,-17.382,-8.927
+Correction,Four records of the later study removed,Cellulose,Shared correction from the other substrates,37,62.702,0.865,-28.928,-36.145,-21.063,-6.873,-11.442,-1.949
+Correction,Four records of the later study removed,Cellulose,Shared correction from the same references,37,61.228,0.919,-30.402,-35.563,-24.701,-8.347,-11.73,-4.814
+Correction,Four records of the later study removed,One random,"Mean of the other substrates, no model",37,76.568,0.676,-6.655,-13.939,1.583,13.322,7.649,18.528
+Correction,Four records of the later study removed,One random,Median of other laboratories,37,31.348,0.919,-51.875,-61.59,-40.542,-31.898,-38.743,-24.842
+Correction,Four records of the later study removed,One random,No correction,37,83.222,0.0,0.0,0.0,0.0,19.977,12.865,26.378
+Correction,Four records of the later study removed,One random,"In-house references, raw mean offset",37,71.119,0.676,-12.103,-21.317,-2.012,7.874,4.133,11.676
+Correction,Four records of the later study removed,One random,"In-house references, shrunken offset",37,63.246,0.811,-19.977,-26.378,-12.865,0.0,0.0,0.0
+Correction,Four records of the later study removed,One random,Shared correction including the predicted substrate,37,49.387,0.892,-33.835,-40.967,-25.531,-13.858,-18.728,-9.59
+Correction,Four records of the later study removed,One random,Shared correction from the other substrates,37,54.617,0.892,-28.606,-35.928,-20.127,-8.629,-13.538,-4.103
+Correction,Four records of the later study removed,One random,Shared correction from the same references,37,69.063,0.838,-14.159,-20.278,-6.596,5.818,0.891,10.318
+Correction,Four records of the later study removed,Two random,"Mean of the other substrates, no model",37,73.998,0.676,-7.449,-15.136,0.76,17.579,10.743,23.184
+Correction,Four records of the later study removed,Two random,Median of other laboratories,37,30.859,0.946,-50.589,-61.003,-39.142,-25.56,-32.661,-18.695
+Correction,Four records of the later study removed,Two random,No correction,37,81.448,0.0,0.0,0.0,0.0,25.028,15.787,33.913
+Correction,Four records of the later study removed,Two random,"In-house references, raw mean offset",37,62.995,0.838,-18.453,-28.445,-7.725,6.576,4.61,8.947
+Correction,Four records of the later study removed,Two random,"In-house references, shrunken offset",37,56.419,0.865,-25.028,-33.913,-15.787,0.0,0.0,0.0
+Correction,Four records of the later study removed,Two random,Shared correction including the predicted substrate,37,47.825,0.919,-33.623,-41.394,-25.175,-8.595,-14.321,-3.996
+Correction,Four records of the later study removed,Two random,Shared correction from the other substrates,37,52.848,0.892,-28.599,-36.713,-19.967,-3.571,-9.297,0.985
+Correction,Four records of the later study removed,Two random,Shared correction from the same references,37,58.975,0.865,-22.473,-30.046,-14.519,2.555,-2.817,6.865
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,"Mean of the other substrates, no model",37,91.189,0.622,-9.339,-17.865,0.294,14.961,8.088,22.485
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,Median of other laboratories,37,33.211,0.919,-67.317,-78.928,-54.632,-43.017,-50.992,-34.243
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,No correction,37,100.528,0.0,0.0,0.0,0.0,24.3,19.178,29.412
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,"In-house references, raw mean offset",37,60.255,0.919,-40.273,-48.558,-31.551,-15.973,-19.487,-12.241
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,"In-house references, shrunken offset",37,76.228,0.919,-24.3,-29.412,-19.178,0.0,0.0,0.0
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,Shared correction including the predicted substrate,37,57.391,0.919,-43.137,-50.832,-34.708,-18.837,-23.477,-13.67
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,Shared correction from the other substrates,37,64.184,0.892,-36.344,-44.29,-27.64,-12.044,-17.122,-6.499
+Correction,"Four records of the later study removed, substrates coded as untreated",Cellulose,Shared correction from the same references,37,64.981,0.919,-35.547,-40.917,-29.515,-11.247,-14.882,-7.415
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,"Mean of the other substrates, no model",37,76.568,0.73,-14.694,-22.75,-5.406,10.002,4.521,15.38
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,Median of other laboratories,37,31.348,0.919,-59.914,-70.455,-47.603,-35.218,-42.219,-27.846
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,No correction,37,91.262,0.0,0.0,0.0,0.0,24.695,17.169,31.461
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,"In-house references, raw mean offset",37,73.777,0.73,-17.484,-27.169,-6.849,7.211,3.228,11.242
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,"In-house references, shrunken offset",37,66.566,0.838,-24.695,-31.461,-17.169,0.0,0.0,0.0
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,Shared correction including the predicted substrate,37,50.634,0.892,-40.627,-48.613,-31.278,-15.932,-21.074,-11.343
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,Shared correction from the other substrates,37,56.343,0.892,-34.918,-43.049,-25.478,-10.223,-15.31,-5.478
+Correction,"Four records of the later study removed, substrates coded as untreated",One random,Shared correction from the same references,37,71.216,0.838,-20.045,-26.955,-11.609,4.65,-0.266,9.357
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,"Mean of the other substrates, no model",37,73.998,0.811,-15.481,-23.947,-6.259,15.361,8.766,20.951
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,Median of other laboratories,37,30.859,0.946,-58.621,-69.981,-46.101,-27.779,-34.895,-20.817
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,No correction,37,89.48,0.0,0.0,0.0,0.0,30.842,21.189,40.18
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,"In-house references, raw mean offset",37,65.115,0.838,-24.365,-34.998,-13.059,6.478,4.326,9.052
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,"In-house references, shrunken offset",37,58.637,0.865,-30.842,-40.18,-21.189,0.0,0.0,0.0
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,Shared correction including the predicted substrate,37,49.085,0.919,-40.395,-49.0,-31.096,-9.553,-15.228,-4.842
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,Shared correction from the other substrates,37,54.586,0.892,-34.893,-43.838,-25.317,-4.051,-9.823,0.685
+Correction,"Four records of the later study removed, substrates coded as untreated",Two random,Shared correction from the same references,37,60.823,0.865,-28.656,-37.009,-19.721,2.186,-3.041,6.492
+Starting from the median of other laboratories,,Cellulose,"In-house references, shrunken offset",37,31.437,,,,,,,
+Starting from the median of other laboratories,,Cellulose,"In-house references, raw mean offset",37,26.42,,,,,,,
+Starting from the median of other laboratories,,Cellulose,No correction,37,33.211,,,,,,,
+Starting from the median of other laboratories,,One random,"In-house references, shrunken offset",37,30.587,,,,,,,
+Starting from the median of other laboratories,,One random,"In-house references, raw mean offset",37,31.735,,,,,,,
+Starting from the median of other laboratories,,One random,No correction,37,31.419,,,,,,,
+Starting from the median of other laboratories,,Two random,"In-house references, shrunken offset",37,30.048,,,,,,,
+Starting from the median of other laboratories,,Two random,"In-house references, raw mean offset",37,29.939,,,,,,,
+Starting from the median of other laboratories,,Two random,No correction,37,31.089,,,,,,,
+Starting from the median of other laboratories,,Three random,"In-house references, shrunken offset",26,30.345,,,,,,,
+Starting from the median of other laboratories,,Three random,"In-house references, raw mean offset",26,30.784,,,,,,,
+Starting from the median of other laboratories,,Three random,No correction,26,30.897,,,,,,,
+Each substrate as the only reference,All sources,Animal feed only,"In-house references, raw mean offset",26,59.992,,,,,,,
+Each substrate as the only reference,All sources,Animal feed only,"In-house references, shrunken offset",26,56.313,,,,,,,
+Each substrate as the only reference,All sources,Animal feed only,No correction,26,70.454,,,,,,,
+Each substrate as the only reference,All sources,Cellulose only,"In-house references, raw mean offset",37,56.895,,,,,,,
+Each substrate as the only reference,All sources,Cellulose only,"In-house references, shrunken offset",37,69.611,,,,,,,
+Each substrate as the only reference,All sources,Cellulose only,No correction,37,87.231,,,,,,,
+Each substrate as the only reference,All sources,Lipid-rich feed only,"In-house references, raw mean offset",37,97.922,,,,,,,
+Each substrate as the only reference,All sources,Lipid-rich feed only,"In-house references, shrunken offset",37,34.104,,,,,,,
+Each substrate as the only reference,All sources,Lipid-rich feed only,No correction,37,51.99,,,,,,,
+Each substrate as the only reference,All sources,Pig feed only,"In-house references, raw mean offset",26,48.008,,,,,,,
+Each substrate as the only reference,All sources,Pig feed only,"In-house references, shrunken offset",26,57.647,,,,,,,
+Each substrate as the only reference,All sources,Pig feed only,No correction,26,76.523,,,,,,,
+Each substrate as the only reference,All sources,Wheat straw only,"In-house references, raw mean offset",33,63.713,,,,,,,
+Each substrate as the only reference,All sources,Wheat straw only,"In-house references, shrunken offset",33,71.796,,,,,,,
+Each substrate as the only reference,All sources,Wheat straw only,No correction,33,88.839,,,,,,,

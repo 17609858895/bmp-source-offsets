@@ -1,0 +1,57 @@
+﻿Analysis,Variable,Reporting rate,Records,Sources,VIF,Spearman rho
+VIF after median imputation,Total solids (%),0.449,,,1.305,
+VIF after median imputation,VS/TS,0.691,,,1.392,
+VIF after median imputation,Ash (%),0.11,,,1.399,
+VIF after median imputation,C (%),0.393,,,1.417,
+VIF after median imputation,H (%),0.34,,,2.085,
+VIF after median imputation,O (%),0.337,,,1.171,
+VIF after median imputation,N (%),0.393,,,1.367,
+VIF after median imputation,S (%),0.104,,,1.983,
+VIF after median imputation,C/N,0.465,,,1.358,
+VIF after median imputation,Cellulose (% VS),0.48,,,1.194,
+VIF after median imputation,Hemicellulose (% VS),0.478,,,1.068,
+VIF after median imputation,Lignin (% VS),0.524,,,1.141,
+VIF after median imputation,Protein (%),0.275,,,1.102,
+VIF after median imputation,Lipid (%),0.162,,,1.387,
+VIF after median imputation,Carbohydrate (%),0.098,,,1.105,
+VIF after median imputation,Inoculum-to-substrate ratio (VS basis),0.395,,,1.023,
+VIF after median imputation,Temperature (°C),0.46,,,1.118,
+VIF after median imputation,Duration (d),0.527,,,1.287,
+VIF after median imputation,Theoretical BMP,0.692,,,1.656,
+"VIF, complete records within elemental variables",C (%),,379.0,17.0,1.221,
+"VIF, complete records within elemental variables",H (%),,379.0,17.0,1.188,
+"VIF, complete records within elemental variables",O (%),,379.0,17.0,1.076,
+"VIF, complete records within elemental variables",N (%),,379.0,17.0,1.218,
+"VIF, complete records within elemental variables",C/N,,379.0,17.0,1.234,
+"VIF, complete records within fibre variables",Cellulose (% VS),,535.0,20.0,1.012,
+"VIF, complete records within fibre variables",Hemicellulose (% VS),,535.0,20.0,1.037,
+"VIF, complete records within fibre variables",Lignin (% VS),,535.0,20.0,1.026,
+"VIF, complete records within proximate variables",Protein (%),,106.0,14.0,1.125,
+"VIF, complete records within proximate variables",Lipid (%),,106.0,14.0,1.142,
+"VIF, complete records within proximate variables",Carbohydrate (%),,106.0,14.0,1.095,
+"VIF, complete records within solids variables",Total solids (%),,82.0,13.0,1.08,
+"VIF, complete records within solids variables",VS/TS,,82.0,13.0,7.758,
+"VIF, complete records within solids variables",Ash (%),,82.0,13.0,7.739,
+"VIF, complete records within test condition variables",Inoculum-to-substrate ratio (VS basis),,205.0,23.0,1.001,
+"VIF, complete records within test condition variables",Temperature (°C),,205.0,23.0,1.002,
+"VIF, complete records within test condition variables",Duration (d),,205.0,23.0,1.002,
+Strongest rank correlations,VS/TS and Ash (%),,119.0,,,-0.943
+Strongest rank correlations,N (%) and C/N,,442.0,,,-0.941
+Strongest rank correlations,Lipid (%) and Theoretical BMP,,183.0,,,0.725
+Strongest rank correlations,C (%) and Theoretical BMP,,430.0,,,0.683
+Strongest rank correlations,C/N and Protein (%),,148.0,,,-0.636
+Strongest rank correlations,Total solids (%) and N (%),,345.0,,,-0.613
+Strongest rank correlations,Total solids (%) and C/N,,402.0,,,0.586
+Strongest rank correlations,H (%) and Theoretical BMP,,384.0,,,0.575
+Strongest rank correlations,VS/TS and C/N,,447.0,,,0.559
+Strongest rank correlations,Lignin (% VS) and Lipid (%),,142.0,,,0.556
+Strongest rank correlations,Ash (%) and Theoretical BMP,,118.0,,,-0.548
+Strongest rank correlations,C (%) and S (%),,116.0,,,-0.544
+Strongest rank correlations,C (%) and H (%),,383.0,,,0.542
+Strongest rank correlations,Ash (%) and Inoculum-to-substrate ratio (VS basis),,92.0,,,0.539
+Strongest rank correlations,Ash (%) and C/N,,78.0,,,-0.533
+Strongest rank correlations,N (%) and Carbohydrate (%),,72.0,,,0.533
+Strongest rank correlations,Ash (%) and Lipid (%),,70.0,,,-0.527
+Strongest rank correlations,VS/TS and N (%),,397.0,,,-0.517
+Strongest rank correlations,VS/TS and C (%),,397.0,,,0.517
+Strongest rank correlations,N (%) and Cellulose (% VS),,270.0,,,-0.515

@@ -1,0 +1,33 @@
+﻿k,Design,Sources,Reduction in MAE (%),Difference from random (points),Lower 95%,Upper 95%
+1,Widest coverage,22,-13.4,-11.4,-21.2,2.0
+1,Most informative,22,-15.4,-13.3,-22.7,-1.4
+1,Random,22,-2.1,0.0,-8.0,4.4
+1,Representative,22,-13.4,-11.4,-21.2,2.0
+2,Widest coverage,22,-9.8,-11.6,-25.0,2.4
+2,Most informative,22,-16.9,-18.7,-46.0,1.0
+2,Random,22,1.8,0.0,-4.2,9.2
+2,Representative,22,-2.6,-4.4,-14.2,3.0
+3,Widest coverage,22,-12.8,-16.2,-31.7,-0.7
+3,Most informative,22,-2.9,-6.4,-16.8,1.7
+3,Random,22,3.4,0.0,-2.9,11.0
+3,Representative,22,-7.1,-10.5,-21.7,-2.7
+4,Widest coverage,22,-9.7,-13.4,-26.6,-2.4
+4,Most informative,22,-4.3,-8.0,-20.8,2.8
+4,Random,22,3.7,0.0,-2.9,11.5
+4,Representative,22,-3.6,-7.3,-22.3,2.0
+5,Widest coverage,22,-10.0,-15.7,-28.3,-5.5
+5,Most informative,22,-6.7,-12.5,-39.7,4.3
+5,Random,22,5.8,0.0,-1.7,15.3
+5,Representative,22,-7.4,-13.2,-41.9,2.5
+6,Widest coverage,22,-8.9,-14.4,-26.6,-4.9
+6,Most informative,22,-4.0,-9.5,-35.0,4.4
+6,Random,22,5.5,0.0,-1.7,14.6
+6,Representative,22,-6.2,-11.7,-37.2,3.7
+7,Widest coverage,22,-12.2,-18.3,-30.7,-7.8
+7,Most informative,22,-1.8,-8.0,-28.4,3.4
+7,Random,22,6.1,0.0,-2.5,16.4
+7,Representative,22,-8.8,-14.9,-45.6,1.8
+8,Widest coverage,22,-10.3,-17.2,-30.9,-6.4
+8,Most informative,22,-3.4,-10.3,-38.1,4.1
+8,Random,22,6.9,0.0,-1.4,17.0
+8,Representative,22,-7.6,-14.5,-46.5,2.8

@@ -1,0 +1,37 @@
+item,value,lo,hi,n_sources
+R2 random split,0.5272369569346465,0.40675668313276747,0.6161910766243855,59
+R2 unseen sources,0.21359372562898926,0.09275351910463944,0.29450260242689297,59
+"R2 unseen sources, mean error of each source removed",0.45801540496680204,0.33992618936683533,0.5795744230426298,59
+share of the loss due to the offset,0.779298435105123,0.4804728974792848,1.1825621604061993,59
+share of the squared error due to the offset,0.3108084043878057,0.21817964882752905,0.46345965564960684,59
+k = 5: R2 none,0.2360028514375478,,,30
+k = 5: R2 hierarchical GP,0.3171029664116221,,,30
+k = 5: R2 shrunken offset,0.3084113461247962,,,30
+k = 5: R2 offset known,0.4126195551229903,,,30
+"k = 5: R2 none, non-nested check",0.2442931207721339,,,30
+"k = 5: share of the possible gain, GP",0.4818026074563594,,,30
+k = 5: MAE none,78.16134272754029,,,30
+k = 5: MAE hierarchical GP,72.33790374669239,,,30
+k = 5: MAE shrunken offset,73.33686089329298,,,30
+k = 5: MAE offset known,67.36375590784793,,,30
+k = 8: R2 none,0.25162602645966964,,,22
+k = 8: R2 hierarchical GP,0.32661626275553146,,,22
+k = 8: R2 shrunken offset,0.3103557920478129,,,22
+k = 8: R2 offset known,0.3992468839673958,,,22
+"k = 8: R2 none, non-nested check",0.2591881081557813,,,22
+"k = 8: share of the possible gain, GP",0.5354197611774583,,,22
+k = 8: MAE none,76.22377962201807,,,22
+k = 8: MAE hierarchical GP,71.11225261675077,,,22
+k = 8: MAE shrunken offset,72.64680879793423,,,22
+k = 8: MAE offset known,67.85067729021715,,,22
+"GP: correlation of the offset between two samples of a source, median source",0.9158777782583718,0.8200868026735553,0.9769826825198177,56
+"Pretreated vs untreated, %, raw",-18.453714038200452,-40.76497752710041,12.261234596575221,59
+"Pretreated vs untreated, %, adjusted for substrate family",-14.447701132113355,-36.92320803932674,16.036272836188736,59
+"Pretreated vs untreated, %, adjusted for lignin",-11.191375783551194,-29.11496904379923,11.26427722224892,59
+"Pretreated vs untreated, %, adjusted for family and lignin",-5.538418977075754,-22.49322771080585,15.125298419819622,59
+"Pretreated vs untreated, %, raw, lignin reported",-28.64436576927698,-55.45847104387362,14.31189399636481,22
+"Pretreated vs untreated, %, adjusted for lignin, lignin reported",-15.273570161355387,-41.94930137489909,23.660319052539023,22
+"Mean lignin, % of VS, untreated",12.112967272727271,,,16
+"Mean lignin, % of VS, pretreated",16.360729166666665,,,8
+"Share lignocellulosic, %, untreated",32.624867162592984,,,48
+"Share lignocellulosic, %, pretreated",56.14973262032086,,,24

@@ -1,0 +1,2 @@
+tau_log_REML,sigma_log_within,mu_log,tau_log_MoM,tau_lo95,tau_hi95,between_study_relSD_pct,ICC_of_residual,share_studies_offset_beyond_20pct,n_studies,hafner2026_round1_eval_labs_RSD_pct,hafner2026_round2_RSD_pct,hafner2026_reference_labs_RSD_pct
+0.479408694115286,0.4360635700153972,-0.16196573345505152,0.5468536936624174,0.3075284567948322,0.8091680174650229,61.51190903573309,0.5472413786289945,0.559322033898305,59,21-33,9-19,5-12

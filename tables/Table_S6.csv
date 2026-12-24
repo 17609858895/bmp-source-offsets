@@ -1,0 +1,39 @@
+﻿Setting,Records,Sources,"LightGBM, random split","Family mean, random split","LightGBM, unseen source","Family mean, unseen source","Lignin only, random split","Lignin only, unseen source","Named model, unseen source",Change after removal,Lower 95%,Upper 95%,Lignin only minus named model
+All,1128,59,0.544,0.094,0.089,-0.045,,,,,,,
+Lignin reported,591,22,0.701,0.023,0.149,-0.155,0.346,0.239,,,,,
+Fibre (C+H+L) reported,535,20,0.679,0.022,-0.012,-0.25,0.318,0.172,,,,,
+Elemental CHNO reported,379,17,0.577,0.024,-0.054,-0.179,,,,,,,
+Proximate (protein+lipid) reported,180,17,0.736,0.003,0.12,-0.344,,,,,,,
+Lignocellulosic family,412,32,0.561,-0.005,-0.059,-0.034,,,,,,,
+Four non-lignocellulosic families,402,36,0.413,0.202,0.121,-0.04,,,,,,,
+Single substrates (no mixture),922,52,0.553,0.088,0.064,-0.032,,,,,,,
+Articles only,710,53,0.62,0.008,0.05,-0.196,,,,,,,
+Three-model average: all variables,1128,59,,,,,,,0.213,-0.0,,,
+"Three-model average: without family, mixing and pretreatment",1128,59,,,,,,,0.213,-0.0,-0.025,0.019,
+Three-model average: without solids,1128,59,,,,,,,0.219,0.006,-0.022,0.024,
+Three-model average: without elemental composition,1128,59,,,,,,,0.222,0.009,-0.017,0.033,
+Three-model average: without fibre,1128,59,,,,,,,0.132,-0.081,-0.152,-0.036,
+"Three-model average: without protein, lipid and carbohydrate",1128,59,,,,,,,0.228,0.015,-0.019,0.043,
+Three-model average: without test conditions,1128,59,,,,,,,0.153,-0.06,-0.132,-0.007,
+Three-model average: without theoretical BMP,1128,59,,,,,,,0.204,-0.009,-0.032,0.005,
+Three-model average: without lignin,1128,59,,,,,,,0.155,-0.058,-0.141,-0.011,
+Three-model average: without ISR,1128,59,,,,,,,0.193,-0.021,-0.066,0.006,
+Three-model average: without temperature and duration,1128,59,,,,,,,0.223,0.01,-0.019,0.034,
+LightGBM: all variables,1128,59,,,,,,,0.11,-0.0,,,
+"LightGBM: without family, mixing and pretreatment",1128,59,,,,,,,0.097,-0.013,-0.054,0.022,
+LightGBM: without solids,1128,59,,,,,,,0.119,0.008,-0.058,0.043,
+LightGBM: without elemental composition,1128,59,,,,,,,0.121,0.01,-0.031,0.044,
+LightGBM: without fibre,1128,59,,,,,,,0.089,-0.021,-0.089,0.027,
+"LightGBM: without protein, lipid and carbohydrate",1128,59,,,,,,,0.164,0.053,-0.046,0.135,
+LightGBM: without test conditions,1128,59,,,,,,,0.099,-0.012,-0.12,0.081,
+LightGBM: without theoretical BMP,1128,59,,,,,,,0.106,-0.004,-0.043,0.026,
+LightGBM: without lignin,1128,59,,,,,,,0.093,-0.018,-0.112,0.051,
+Records reporting lignin: lignin only,591,22,,,,,,,0.239,,,,
+"Records reporting lignin: elastic net, trained on these records",591,22,,,,,,,0.142,,-0.138,0.387,0.097
+"Records reporting lignin: extremely randomised trees, trained on these records",591,22,,,,,,,0.161,,-0.006,0.174,0.078
+"Records reporting lignin: LightGBM, trained on these records",591,22,,,,,,,0.105,,-0.1,0.37,0.134
+"Records reporting lignin: three-model average, trained on these records",591,22,,,,,,,0.193,,-0.093,0.229,0.046
+"Records reporting lignin: elastic net, trained on all records",591,22,,,,,,,0.298,,-0.124,0.061,-0.059
+"Records reporting lignin: extremely randomised trees, trained on all records",591,22,,,,,,,0.168,,0.009,0.177,0.071
+"Records reporting lignin: LightGBM, trained on all records",591,22,,,,,,,0.191,,-0.164,0.31,0.048
+"Records reporting lignin: three-model average, trained on all records",591,22,,,,,,,0.347,,-0.228,0.011,-0.108

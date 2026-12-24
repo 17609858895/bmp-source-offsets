@@ -1,0 +1,8 @@
+combination,n,R2
+All learners,21,0.185186714507235
+Median of all learners,21,0.1886956770287498
+ElasticNet+ExtraTrees+LightGBM,3,0.21359372562898926
+Median triple,3,0.1453718362756788
+Best triple,3,0.21359372562898926
+Share of triples above the best single learner,1330,0.40150375939849625
+Rank of the three used,1330,1.0

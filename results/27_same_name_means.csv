@@ -1,0 +1,58 @@
+name,g,m,n
+avocado,90_Thermogravimetric_substrate_analysis_biogas_methane_prediction,5.043425116919247,1
+avocado,Appraising_models_BMP_avocado_oil_byproducts,5.507942198087427,2
+avocado,Elucidating_Biodegradation_Kinetics_BMP_Avocado_ByProducts_hyphen,4.543973361881058,2
+banana peel,ART_031,5.666426688112432,1
+banana peel,ART_037,5.592105757431579,1
+barley,ART_031,5.38764562424504,2
+barley,ART_072,5.779937921265798,2
+cabbage,24_Kouas_2018,5.720311776607412,1
+cabbage,56_ML_prediction_methane_lignocellulosic_wastes,5.154018842699555,8
+cabbage,ART_031,5.547128664610824,1
+carrot,56_ML_prediction_methane_lignocellulosic_wastes,5.672670132963575,1
+carrot,ART_031,5.961005339623274,1
+cattle manure,24_Kouas_2018,4.248495242049359,1
+cattle manure,ART_032,5.318119993844216,1
+cattle manure,ART_072,5.1647859739235145,1
+cattle manure,EXT_HosseiniKoupaie2019,5.693505633105113,2
+cattle manure,EXT_Lallement2023,5.414309811580469,14
+food waste,7_Microalgae_FoodWaste_CoDigestion,6.355586691681764,1
+food waste,84_Rapid_estimation_BMP_plant_biomasses_FTIR_photoacoustic,5.95362884300702,5
+grass,ART_031,5.796904181835116,25
+grass,ART_072,5.759419229520375,5
+grass,EXT_Lallement2023,5.6054513962158055,3
+horse manure,ART_032,5.043425116919247,1
+horse manure,EXT_Lallement2023,5.531129408210358,8
+maize silage,9_Fungal_Pretreatment_CornSilage_Kinetics,5.911501195115955,2
+maize silage,ART_031,5.954696822915768,1
+maize stover,56_ML_prediction_methane_lignocellulosic_wastes,5.4860409726309864,1
+maize stover,ART_031,5.481215205918825,8
+maize stover,EXT_LiuBayard2014,5.8664680569332965,1
+municipal organic waste,84_Rapid_estimation_BMP_plant_biomasses_FTIR_photoacoustic,4.869071729774468,1
+municipal organic waste,89_Theoretical_methane_codigestion_OFMSW_biological_sludge,5.305789381386738,1
+newspaper or paper,56_ML_prediction_methane_lignocellulosic_wastes,5.754387529106417,3
+newspaper or paper,8_AD_Modeling_OFMSW_Components,5.37989735354046,1
+newspaper or paper,ART_031,5.441272023820339,2
+newspaper or paper,ART_043,5.562455643630981,2
+newspaper or paper,EXT_LiuBayard2014,5.5134287461649825,1
+pig manure,ART_020,6.386879319362645,1
+pig manure,ART_032,5.777652323222656,1
+pig manure,ART_072,5.563244577709117,2
+pig manure,Modeling fate organic nitrogen AD bioaccessibility ADM1,5.765817865575654,1
+potato,56_ML_prediction_methane_lignocellulosic_wastes,5.475686478877873,4
+potato,ART_031,5.8126368795682835,1
+potato,ART_072,5.877637693711934,2
+poultry manure,ART_032,5.556828061699537,1
+poultry manure,EXT_Lallement2023,5.428622293397122,5
+rice straw,54_ML_RSM_sugarcane_bagasse_biochar_AD,5.161351511474879,1
+rice straw,56_ML_prediction_methane_lignocellulosic_wastes,5.63956390232955,1
+rice straw,ART_031,5.2832037287379885,1
+rice straw,RiceStraw_Hydrilla_RSM,5.051905188294473,1
+sorghum,ART_031,5.356959567630143,3
+sorghum,EXT_Lallement2023,5.762533940043358,8
+switchgrass,56_ML_prediction_methane_lignocellulosic_wastes,5.505209577276196,1
+switchgrass,ART_031,5.170598353559362,3
+tomato,24_Kouas_2018,5.849324779946859,1
+tomato,56_ML_prediction_methane_lignocellulosic_wastes,5.19996223178181,3
+wheat straw,56_ML_prediction_methane_lignocellulosic_wastes,5.320519074531723,1
+wheat straw,ART_031,5.0902471397313045,1

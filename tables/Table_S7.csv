@@ -1,0 +1,33 @@
+﻿Combination,Learners or combinations,R2 or value
+All learners,21,0.185
+Median of all learners,21,0.189
+"Three-model average (elastic net, extra trees, LightGBM)",3,0.214
+Median triple,3,0.145
+Best triple,3,0.214
+Share of triples above the best single learner,1330,0.402
+Rank of the three used,1330,1.0
+Rank 1: Elastic net + Extra trees + LightGBM,3,0.214
+Rank 2: Elastic net + Extra trees + Histogram gradient boosting,3,0.213
+Rank 3: Bayesian ridge + Extra trees + LightGBM,3,0.212
+Rank 4: Bayesian ridge + Extra trees + Histogram gradient boosting,3,0.212
+Rank 5: Elastic net + Gaussian process + Histogram gradient boosting,3,0.212
+Rank 6: Elastic net + AdaBoost + LightGBM,3,0.212
+Rank 7: Elastic net + Gaussian process + LightGBM,3,0.211
+Rank 8: Bayesian ridge + AdaBoost + LightGBM,3,0.211
+Rank 9: Bayesian ridge + Extra trees + AdaBoost,3,0.21
+Rank 10: Bayesian ridge + Kernel ridge + LightGBM,3,0.21
+Rank 11: Elastic net + Kernel ridge + LightGBM,3,0.209
+Rank 12: Elastic net + AdaBoost + Histogram gradient boosting,3,0.208
+Rank 13: Bayesian ridge + AdaBoost + Histogram gradient boosting,3,0.208
+Rank 14: Bayesian ridge + Kernel ridge + Histogram gradient boosting,3,0.208
+Rank 15: Bayesian ridge + Gaussian process + Histogram gradient boosting,3,0.206
+Rank 16: Elastic net + Kernel ridge + Histogram gradient boosting,3,0.206
+Rank 17: Elastic net + Extra trees + XGBoost,3,0.206
+Rank 18: Bayesian ridge + Gaussian process + LightGBM,3,0.206
+Rank 19: Bayesian ridge + Kernel ridge + AdaBoost,3,0.206
+Rank 20: Elastic net + Extra trees + AdaBoost,3,0.205
+Rank 21: Bayesian ridge + Extra trees + XGBoost,3,0.205
+Rank 22: Bayesian ridge + Extra trees + CatBoost,3,0.204
+Rank 23: Bayesian ridge + Gaussian process + AdaBoost,3,0.204
+Rank 24: Bayesian ridge + Gaussian process + Extra trees,3,0.204
+Rank 25: Elastic net + Bayesian ridge + Histogram gradient boosting,3,0.204

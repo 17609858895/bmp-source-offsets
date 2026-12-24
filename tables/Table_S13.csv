@@ -1,0 +1,40 @@
+﻿Analysis,Estimate,Sources,Change in BMP (%),Lower 95%,Upper 95%,P
+Main estimators,"Difference between pretreated and untreated records, raw",59,-18.454,-40.765,12.261,
+Main estimators,"Difference between pretreated and untreated records, adjusted for substrate family",59,-14.448,-36.923,16.036,
+Main estimators,"Difference between pretreated and untreated records, adjusted for lignin",59,-11.191,-29.115,11.264,
+Main estimators,"Difference between pretreated and untreated records, adjusted for family and lignin",59,-5.538,-22.493,15.125,
+Main estimators,"SHAP contribution, pooled",59,1.126,,,
+Nuisance learner,LightGBM,13,23.569,3.082,48.127,0.026
+Nuisance learner,Random forest,13,26.311,8.51,47.031,0.006
+Nuisance learner,Lasso,13,29.281,4.498,59.941,0.022
+Nuisance learner,Ridge,13,17.452,0.283,37.56,0.047
+Random data split,Split 1,13,21.809,-5.858,57.607,0.121
+Random data split,Split 2,13,25.603,2.771,53.508,0.029
+Random data split,Split 3,13,31.558,6.011,63.263,0.017
+Random data split,Split 4,13,32.959,15.979,52.426,0.001
+Random data split,Split 5,13,11.868,-11.285,41.065,0.313
+Random data split,Split 6,13,28.701,4.636,58.301,0.021
+Random data split,Split 7,13,29.34,9.883,52.243,0.005
+Random data split,Split 8,13,14.389,-6.061,39.29,0.163
+Random data split,Split 9,13,27.914,1.577,61.079,0.038
+Random data split,Split 10,13,22.779,0.423,50.112,0.046
+Additional random variable,LightGBM,13,29.962,8.949,55.027,0.007
+Type of pretreatment,mechanical,8,29.151,9.946,51.711,0.007
+Type of pretreatment,alkaline,3,79.224,-27.734,344.487,0.11
+Type of pretreatment,thermal/other,4,7.943,-40.356,95.356,0.709
+Main estimators,Pooled DML,59,19.503,-7.066,53.668,0.161
+Main estimators,"DML within sources, cross-fitting by whole sources",13,34.969,9.969,65.652,0.008
+Main estimators,"Pairs of the same substrate, averaged by source",4,35.326,0.844,81.599,0.047
+One source left out,Without 57_Mechanical_pretreatment_biogas_lignocellulosic_v1,12,20.343,,,
+One source left out,Without 59_Mechanical_pretreatment_lignocelluloses_Dahunsi,12,30.279,,,
+One source left out,Without 88_Ability_macroalgae_stabilise_optimise_AD_household_foodwaste,12,28.903,,,
+One source left out,Without 90_Thermogravimetric_substrate_analysis_biogas_methane_prediction,12,23.203,,,
+One source left out,Without 9_Fungal_Pretreatment_CornSilage_Kinetics,12,19.447,,,
+One source left out,Without ART_020,12,30.603,,,
+One source left out,Without ART_036,12,20.26,,,
+One source left out,Without ART_037,12,26.934,,,
+One source left out,Without ART_042,12,25.751,,,
+One source left out,Without ART_043,12,28.223,,,
+One source left out,Without BMP_biodegradability_alkali_yard_wastes,12,19.127,,,
+One source left out,Without Mesophilic anaerobic codigestion OFMSW LFHTC sewage sludge,12,18.341,,,
+One source left out,Without Methane yield prediction ultrasonic pretreated sewage sludge ANN,12,27.397,,,

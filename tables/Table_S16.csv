@@ -1,0 +1,19 @@
+﻿Analysis,k,Method,Sources,Records covered,Share of sources with coverage of at least 0.8,Mean width,Value
+"90% intervals, three-model average",0.0,Records exchangeable,59.0,0.817,0.542,272.643,
+"90% intervals, three-model average",0.0,Sources exchangeable,59.0,0.936,0.831,404.585,
+"90% intervals, three-model average, nested",0.0,Sources exchangeable,33.0,0.936,0.818,415.173,
+"90% intervals, three-model average, nested",1.0,Shrunken offset,33.0,0.908,0.848,349.404,
+"90% intervals, three-model average, nested",3.0,Shrunken offset,33.0,0.907,0.818,329.903,
+"90% intervals, three-model average, nested",5.0,Shrunken offset,33.0,0.911,0.848,326.813,
+"90% intervals, three-model average, nested",1.0,Hierarchical GP,33.0,0.908,0.879,341.596,
+"90% intervals, three-model average, nested",3.0,Hierarchical GP,33.0,0.904,0.848,318.733,
+"90% intervals, three-model average, nested",5.0,Hierarchical GP,33.0,0.908,0.848,314.447,
+"90% intervals, CatBoost",0.0,Records exchangeable,,0.788,0.446,323.09,
+"90% intervals, CatBoost",0.0,Sources exchangeable,,0.942,0.875,611.567,
+"90% intervals, CatBoost",0.0,"Sources exchangeable, scaled residuals",,0.849,0.661,447.015,
+"Hyperparameters, median over 59 outer folds",,"Shrunken offset, tau",,,,,86.426
+"Hyperparameters, median over 59 outer folds",,"Shrunken offset, sigma",,,,,99.083
+"Hyperparameters, median over 59 outer folds",,"Hierarchical GP, tau",,,,,1.423
+"Hyperparameters, median over 59 outer folds",,"Hierarchical GP, s",,,,,89.548
+"Hyperparameters, median over 59 outer folds",,"Hierarchical GP, length scale",,,,,5.319
+"Hyperparameters, median over 59 outer folds",,"Hierarchical GP, sigma",,,,,93.427

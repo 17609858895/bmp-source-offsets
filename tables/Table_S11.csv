@@ -1,0 +1,58 @@
+﻿Substrate,Source identifier in the dataset,Records,Geometric mean BMP
+Avocado,90_Thermogravimetric_substrate_analysis_biogas_methane_prediction,1,155.0
+Avocado,Appraising_models_BMP_avocado_oil_byproducts,2,247.0
+Avocado,Elucidating_Biodegradation_Kinetics_BMP_Avocado_ByProducts_hyphen,2,94.0
+Banana peel,ART_031,1,289.0
+Banana peel,ART_037,1,268.0
+Barley,ART_031,2,219.0
+Barley,ART_072,2,324.0
+Cabbage,24_Kouas_2018,1,305.0
+Cabbage,56_ML_prediction_methane_lignocellulosic_wastes,8,173.0
+Cabbage,ART_031,1,256.0
+Carrot,56_ML_prediction_methane_lignocellulosic_wastes,1,291.0
+Carrot,ART_031,1,388.0
+Cattle manure,24_Kouas_2018,1,70.0
+Cattle manure,ART_032,1,204.0
+Cattle manure,ART_072,1,175.0
+Cattle manure,EXT_HosseiniKoupaie2019,2,297.0
+Cattle manure,EXT_Lallement2023,14,225.0
+Food waste,7_Microalgae_FoodWaste_CoDigestion,1,576.0
+Food waste,84_Rapid_estimation_BMP_plant_biomasses_FTIR_photoacoustic,5,385.0
+Grass,ART_031,25,329.0
+Grass,ART_072,5,317.0
+Grass,EXT_Lallement2023,3,272.0
+Horse manure,ART_032,1,155.0
+Horse manure,EXT_Lallement2023,8,252.0
+Maize silage,9_Fungal_Pretreatment_CornSilage_Kinetics,2,369.0
+Maize silage,ART_031,1,386.0
+Maize stover,56_ML_prediction_methane_lignocellulosic_wastes,1,241.0
+Maize stover,ART_031,8,240.0
+Maize stover,EXT_LiuBayard2014,1,353.0
+Municipal organic waste,84_Rapid_estimation_BMP_plant_biomasses_FTIR_photoacoustic,1,130.0
+Municipal organic waste,89_Theoretical_methane_codigestion_OFMSW_biological_sludge,1,202.0
+Newspaper or paper,56_ML_prediction_methane_lignocellulosic_wastes,3,316.0
+Newspaper or paper,8_AD_Modeling_OFMSW_Components,1,217.0
+Newspaper or paper,ART_031,2,231.0
+Newspaper or paper,ART_043,2,260.0
+Newspaper or paper,EXT_LiuBayard2014,1,248.0
+Pig manure,ART_020,1,594.0
+Pig manure,ART_032,1,323.0
+Pig manure,ART_072,2,261.0
+Pig manure,Modeling fate organic nitrogen AD bioaccessibility ADM1,1,319.0
+Potato,56_ML_prediction_methane_lignocellulosic_wastes,4,239.0
+Potato,ART_031,1,335.0
+Potato,ART_072,2,357.0
+Poultry manure,ART_032,1,259.0
+Poultry manure,EXT_Lallement2023,5,228.0
+Rice straw,54_ML_RSM_sugarcane_bagasse_biochar_AD,1,174.0
+Rice straw,56_ML_prediction_methane_lignocellulosic_wastes,1,281.0
+Rice straw,ART_031,1,197.0
+Rice straw,RiceStraw_Hydrilla_RSM,1,156.0
+Sorghum,ART_031,3,212.0
+Sorghum,EXT_Lallement2023,8,318.0
+Switchgrass,56_ML_prediction_methane_lignocellulosic_wastes,1,246.0
+Switchgrass,ART_031,3,176.0
+Tomato,24_Kouas_2018,1,347.0
+Tomato,56_ML_prediction_methane_lignocellulosic_wastes,3,181.0
+Wheat straw,56_ML_prediction_methane_lignocellulosic_wastes,1,204.0
+Wheat straw,ART_031,1,162.0

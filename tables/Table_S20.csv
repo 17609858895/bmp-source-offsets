@@ -1,0 +1,6 @@
+﻿Comparison,Difference,Lower 95%,Upper 95%,One-sided P,Sources
+"R2, unseen source: three-model average - elastic net",0.0584,-0.0204,0.2022,0.0916,
+"R2, unseen source: three-model average - CatBoost",0.0877,0.0288,0.1549,0.0008,
+"R2, unseen source: three-model average - global mean",0.2488,0.1443,0.3829,0.0002,
+"R2, unseen source: elastic net - global mean",0.1904,0.0092,0.346,0.0218,
+Coverage within a source: sources exchangeable - records exchangeable,0.2326,0.1693,0.3028,0.0,56.0

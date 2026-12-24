@@ -1,0 +1,48 @@
+﻿Variable,Dataset column,Group,Role,Reported (%)
+Measured BMP (mL CH4 g-1 VS),bmp_ml_g_vs,Target,Target,100.0
+Total solids (%),ts_pct,Solids,Input,44.9
+VS/TS,vs_ts,Solids,Input,69.1
+C/N,cn_ratio,Elemental,Input,46.5
+C (%),c_pct,Elemental,Input,39.3
+H (%),h_pct,Elemental,Input,34.0
+O (%),o_pct,Elemental,Input,33.7
+N (%),n_pct,Elemental,Input,39.3
+S (%),s_pct,Elemental,Input,10.4
+Cellulose (% VS),cellulose_pct,Fibre,Input,48.0
+Hemicellulose (% VS),hemicellulose_pct,Fibre,Input,47.8
+Lignin (% VS),lignin_pct,Fibre,Input,52.4
+Non-lignocellulosic fraction (%),non_lignocellulosic_pct,Fibre,Input,13.9
+Protein (%),protein_pct,Proximate,Input,27.5
+Lipid (%),lipid_pct,Proximate,Input,16.2
+Carbohydrate (%),carbohydrate_pct,Proximate,Input,9.8
+Soluble sugar (%),soluble_saccharide_pct,Proximate,Input,9.1
+Ash (%),ash_pct,Solids,Input,11.0
+Inoculum-to-substrate ratio (VS basis),isr_vs,Test conditions,Input,39.5
+Temperature (°C),temperature_c,Test conditions,Input,46.0
+Duration (d),duration_d,Test conditions,Input,52.7
+Theoretical BMP,bmp_theoretical,Theoretical BMP,Input,69.2
+"Theoretical BMP, elemental route",bmp_theoretical_elemental,Theoretical BMP,Input,34.0
+"Theoretical BMP, macromolecular route",bmp_theoretical_macromolecule,Theoretical BMP,Input,57.5
+Substrate family,substrate_family,Context,Input,100.0
+Mixture,is_mixture,Context,Input,100.0
+Pretreatment category,pretreatment_category,Context,Input,100.0
+Inoculum category,inoculum_category,Test conditions,Input,100.0
+Gas volume at standard conditions,stp_normalized,Test conditions,Input,41.9
+Route of theoretical BMP,bmp_theoretical_source,Theoretical BMP,Input,100.0
+H/C atomic ratio,,Derived,"Input, computed from the reported variables",34.0
+O/C atomic ratio,,Derived,"Input, computed from the reported variables",33.7
+N/C atomic ratio,,Derived,"Input, computed from the reported variables",39.2
+Lignocellulose (sum),,Derived,"Input, computed from the reported variables",53.0
+Lignin share of lignocellulose,,Derived,"Input, computed from the reported variables",52.4
+Share of VS covered by measured fractions,,Derived,"Input, computed from the reported variables",69.2
+Number of variables reported,,Derived,"Input, computed from the reported variables",100.0
+,bmp_raw_value,,"Excluded, derived from the target",48.7
+,bmp_relative_pct,,"Excluded, derived from the target",0.0
+,bmp_relative_reference,,"Excluded, derived from the target",41.9
+,biodegradability_pct,,"Excluded, derived from the target",25.4
+,bmp_sd,,"Excluded, derived from the target",27.5
+,degradability_vs_reported_theoretical,,"Excluded, derived from the target",0.4
+,bmp_relative_resolved,,"Excluded, derived from the target",100.0
+,bmp_ml_g_vs_precheck,,"Excluded, derived from the target",100.0
+,biodegradability_factor,,"Excluded, derived from the target",69.2
+,biodegradability_plausible,,"Excluded, derived from the target",69.2

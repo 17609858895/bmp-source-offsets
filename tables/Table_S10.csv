@@ -1,0 +1,95 @@
+﻿Analysis,Setting,R2,RMSE,MAE
+Target,"CatBoost, BMP as target, all records",0.126,122.285,86.989
+Target,"CatBoost, BMP as target, records with theoretical BMP",0.16,95.171,73.01
+Target,"CatBoost, BMP as target, elemental",0.011,100.311,78.213
+Target,"CatBoost, BMP as target, macromolecule",0.212,89.948,68.003
+Target,"CatBoost, ln BMP as target, all records",0.051,127.438,87.913
+Target,"CatBoost, ln BMP as target, records with theoretical BMP",0.166,94.852,71.628
+Target,"CatBoost, ln BMP as target, elemental",0.213,89.507,67.325
+Target,"CatBoost, ln BMP as target, macromolecule",0.031,99.725,75.769
+Target,"CatBoost, ln biodegradability as target, all records",0.016,129.75,96.421
+Target,"CatBoost, ln biodegradability as target, records with theoretical BMP",-0.092,108.512,86.633
+Target,"CatBoost, ln biodegradability as target, elemental",-0.038,102.796,81.73
+Target,"CatBoost, ln biodegradability as target, macromolecule",-0.261,113.742,91.351
+Target,"LightGBM, BMP as target, all records",0.11,123.414,88.506
+Target,"LightGBM, BMP as target, records with theoretical BMP",0.153,95.581,72.709
+Target,"LightGBM, BMP as target, elemental",-0.075,104.611,82.573
+Target,"LightGBM, BMP as target, macromolecule",0.279,86.001,63.217
+Target,"LightGBM, ln BMP as target, all records",0.03,128.805,90.919
+Target,"LightGBM, ln BMP as target, records with theoretical BMP",0.075,99.848,76.065
+Target,"LightGBM, ln BMP as target, elemental",-0.024,102.07,78.111
+Target,"LightGBM, ln BMP as target, macromolecule",0.071,97.661,74.096
+Target,"LightGBM, ln biodegradability as target, all records",-0.02,132.082,98.58
+Target,"LightGBM, ln biodegradability as target, records with theoretical BMP",-0.144,111.06,87.258
+Target,"LightGBM, ln biodegradability as target, elemental",-0.337,116.647,92.694
+Target,"LightGBM, ln biodegradability as target, macromolecule",-0.083,105.405,82.026
+Source structure,"LightGBM, pooled",0.028,128.932,91.335
+Source structure,"LightGBM, within-source target",-0.105,137.518,98.311
+Source structure,"LightGBM, source means as inputs",0.011,130.103,91.312
+Source structure,"LightGBM, within-source target and source means",-0.192,142.777,100.53
+Source structure,"LightGBM, boosting with random intercept",-0.136,139.403,99.978
+Source structure,"Elastic net, pooled",-2.627,249.085,100.345
+Source structure,"Elastic net, within-source target",-13.858,504.173,115.623
+Source structure,"Elastic net, source means as inputs",-2.174,233.027,111.594
+Source structure,"Elastic net, within-source target and source means",-10.395,441.526,112.986
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.0, all records, full inputs",-0.059,134.594,96.887
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.0, all records, full inputs",-0.854,178.086,130.924
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.5, all records, full inputs",0.128,122.127,87.026
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.5, all records, full inputs",0.02,129.479,99.482
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 1.0, all records, full inputs",0.099,124.166,88.773
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 1.0, all records, full inputs",0.013,129.924,99.111
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 2.0, all records, full inputs",0.052,127.381,92.701
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 2.0, all records, full inputs",-0.05,134.038,101.501
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 5.0, all records, full inputs",0.057,127.046,92.524
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 5.0, all records, full inputs",-0.263,146.986,110.66
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 20.0, all records, full inputs",0.022,129.326,95.788
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 20.0, all records, full inputs",-1.093,189.21,130.93
+Invariance penalties and constraints,"Monotone constraints, LightGBM, all records, full inputs",0.102,123.97,87.889
+Invariance penalties and constraints,"LightGBM with monotone constraints and source penalty, gamma = 5, all records, full inputs",0.072,126.034,91.879
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.0, all records, composition only",-0.042,133.537,97.822
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.0, all records, composition only",-0.458,157.948,117.977
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.5, all records, composition only",0.063,126.642,91.229
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.5, all records, composition only",-0.0,130.81,95.284
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 1.0, all records, composition only",0.035,128.47,93.195
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 1.0, all records, composition only",-0.017,131.901,93.854
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 2.0, all records, composition only",0.024,129.241,94.884
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 2.0, all records, composition only",-0.049,133.989,93.524
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 5.0, all records, composition only",0.01,130.129,97.496
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 5.0, all records, composition only",-0.093,136.732,95.963
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 20.0, all records, composition only",-0.051,134.093,102.205
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 20.0, all records, composition only",-0.219,144.389,106.308
+Invariance penalties and constraints,"Monotone constraints, LightGBM, all records, composition only",0.029,128.875,94.576
+Invariance penalties and constraints,"LightGBM with monotone constraints and source penalty, gamma = 5, all records, composition only",0.004,130.506,98.299
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.0, lignin reported, full inputs",0.196,91.64,74.916
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.0, lignin reported, full inputs",-1.002,144.599,115.007
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.5, lignin reported, full inputs",0.161,93.617,74.153
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.5, lignin reported, full inputs",-0.137,108.982,84.286
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 1.0, lignin reported, full inputs",0.147,94.387,75.028
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 1.0, lignin reported, full inputs",-0.261,114.737,88.751
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 2.0, lignin reported, full inputs",0.151,94.177,75.605
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 2.0, lignin reported, full inputs",-0.454,123.224,96.041
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 5.0, lignin reported, full inputs",0.056,99.31,80.617
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 5.0, lignin reported, full inputs",-0.744,134.971,106.426
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 20.0, lignin reported, full inputs",0.199,91.491,73.874
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 20.0, lignin reported, full inputs",-1.041,146.007,116.261
+Invariance penalties and constraints,"Monotone constraints, LightGBM, lignin reported, full inputs",0.092,97.369,77.895
+Invariance penalties and constraints,"LightGBM with monotone constraints and source penalty, gamma = 5, lignin reported, full inputs",0.057,99.225,80.275
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.0, lignin reported, composition only",0.213,90.666,73.509
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.0, lignin reported, composition only",-0.719,133.994,107.043
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 0.5, lignin reported, composition only",0.142,94.671,73.899
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 0.5, lignin reported, composition only",-0.277,115.507,89.767
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 1.0, lignin reported, composition only",0.132,95.202,75.004
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 1.0, lignin reported, composition only",-0.312,117.074,91.075
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 2.0, lignin reported, composition only",0.12,95.879,76.367
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 2.0, lignin reported, composition only",-0.414,121.516,95.61
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 5.0, lignin reported, composition only",0.125,95.609,76.702
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 5.0, lignin reported, composition only",-0.649,131.246,104.146
+Invariance penalties and constraints,"LightGBM with source penalty, gamma = 20.0, lignin reported, composition only",0.027,100.784,81.922
+Invariance penalties and constraints,"Ridge with source penalty, gamma = 20.0, lignin reported, composition only",-1.135,149.331,116.578
+Invariance penalties and constraints,"Monotone constraints, LightGBM, lignin reported, composition only",0.081,97.945,78.147
+Invariance penalties and constraints,"LightGBM with monotone constraints and source penalty, gamma = 5, lignin reported, composition only",-0.001,102.261,82.485
+Substrate name,"Substrate name only, ridge",-0.068,135.16,98.931
+Substrate name,"Substrate name only, nearest neighbours",-0.068,135.171,101.665
+Substrate name,"Composition only, LightGBM",0.118,122.87,88.045
+Substrate name,"Composition and substrate name, LightGBM",0.134,121.753,85.655
+Substrate name,Stack of name and composition models,0.127,122.225,88.509
