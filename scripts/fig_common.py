@@ -1,4 +1,4 @@
-"""Shared figure infrastructure for the BMP manuscript (Fig. 1-7, Fig. S1-S10).
+"""Shared figure infrastructure for the BMP manuscript. Fig. S1-S10 use render() below; the layout of Fig. 1-7 is in fig_main.py.
 
 - Style helpers and palettes are in ml_publication_style.py and scientific_palettes.py.
 - Every panel is a function draw(fig, subplotspec) -> list[Axes]. The same function renders the panel in the
