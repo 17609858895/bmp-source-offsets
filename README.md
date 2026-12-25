@@ -21,7 +21,7 @@ Please cite the original publications when you use these data.
 - `scripts/bmp_common.py`: data preparation, learners and cross-validation helpers
 - `scripts/01_…` to `scripts/28_…`: analyses, numbered in the order in which they are run
 - `scripts/25_supplementary_tables.py`: assembles the supplementary tables
-- `scripts/make_fig*.py`, `scripts/generate_paper_figures.py`: figures (`scripts/fig_main.py`: layout of the main figures, drawn at the printed width of 146 mm)
+- `scripts/make_fig*.py`, `scripts/generate_paper_figures.py`: figures (`scripts/fig_main.py`: layout of the figures, drawn at the printed width of 146 mm)
 - `results/`: output of the analyses (predictions, metrics, intervals). In the files `28_*`, "Test 1" and "Test 2" are the first and second round of the second inter-laboratory study
 - `tables/`: Tables S1–S23 as CSV files and as one workbook
 

@@ -29,7 +29,7 @@ def draw_a(fig, spec):
     ax.scatter(d.index, d.c, s=6 + 2.2 * np.sqrt(d.n), color=[FAMILY_COL[f] for f in d.family], ec=INK, lw=0.5, zorder=3)
     ax.axhline(0, color=INK, lw=0.6, ls=":")
     ax.set_yticks(np.log1p(np.array(PCT) / 100)); ax.set_yticklabels([(f"+{t}" if t > 0 else str(t).replace("-", "−")) for t in PCT])
-    ax.set_ylim(np.log1p(-0.925), np.log1p(1.15)); ax.set_xlim(-1, len(d)); ax.set_xticks([0, 9, 19, 29, 39, 49, 58]); ax.set_xticklabels(["1", "10", "20", "30", "40", "50", "59"])
+    ax.set_ylim(np.log1p(-0.946), np.log1p(1.3)); ax.set_xlim(-1, len(d)); ax.set_xticks([0, 9, 19, 29, 39, 49, 58]); ax.set_xticklabels(["1", "10", "20", "30", "40", "50", "59"])
     sax(ax, xlabel="Sources, ranked by offset", ylabel="Source offset (% of predicted BMP)")
     note(ax, f"Compiled sources: τ = {TAU.tau_log_REML:.2f}\nCommon protocol: τ = {te:.2f}", dx=2)
     hs = [Line2D([], [], marker="o", ls="", mfc=FAMILY_COL[k], mec=INK, mew=0.5, ms=4.4) for k in FAMILY_COL] + [Patch(fc=C["teal"], alpha=0.6), Patch(fc=C["teal"], alpha=0.28)]
@@ -83,7 +83,7 @@ def draw_c(fig, spec):
     ax.scatter(f["mean"], f.precision, s=14, color=[FAMILY_COL[fam.get(g, "other")] for g in f.g], ec=INK, lw=0.5, zorder=3)
     V = pd.read_csv(RES / "19_variance_budget.csv").iloc[1]; out = np.mean(np.abs(f["mean"] - mu) > 1.96 / f.precision)
     note(ax, f"I$^2$ = {V.I2:.2f}\n{out * 100:.0f}% outside the\n95% funnel", dx=2)
-    ax.set_xlim(-2.25, 1.05); ax.set_xticks([-2, -1, 0, 1]); ax.set_xticklabels(["−2", "−1", "0", "1"]); ax.set_ylim(0, 40); ax.set_yticks([0, 10, 20, 30, 40])
+    ax.set_xlim(-3.5, 1.1); ax.set_xticks([-3, -2, -1, 0, 1]); ax.set_xticklabels(["−3", "−2", "−1", "0", "1"]); ax.set_ylim(0, 40); ax.set_yticks([0, 10, 20, 30, 40])
     sax(ax, xlabel="Source mean residual (ln units)", ylabel="Precision (1/SE)")
     return [ax]
 

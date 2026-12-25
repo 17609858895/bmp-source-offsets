@@ -1,4 +1,4 @@
-"""Layout and style of the main figures (Fig. 1-7).
+"""Layout and style of all figures (Fig. 1-7 and S1-S10).
 
 The canvas has the width that the figures have in the manuscript (146 mm), so that every size below is the printed
 size: 8 pt regular Arial for all text, 7 pt for numbers in matrices and 10 pt for the panel letters. Panels are placed
